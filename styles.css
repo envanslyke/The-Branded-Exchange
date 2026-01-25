@@ -6,13 +6,17 @@
     box-sizing: border-box;
 }
 
+p{
+    font-size: 22px;
+}
+
 a{
     text-decoration: none;
     color: #e1dad1;
 }
 
 body{
-    background-color: #e1dad1;
+    background-color: rgba(77, 37, 15,.3);
 }
 
 section{
@@ -44,8 +48,9 @@ header{
 }
 
 .logo img{
-    height: 40px;
+    height: 55px;
     color: white;
+    margin-top: 5px;
 }
 
 .nav{
@@ -65,6 +70,11 @@ header{
 
 .hamburger{
     display: none;
+    z-index: 1000;
+}
+
+.hamburger-icon{
+    font-size: 32px;
 }
 
 .hamburger-icon:hover{
@@ -79,8 +89,8 @@ header{
     flex-direction: column;
     height: auto;
     text-align: right;
-    padding: 10px 20px 20px 20px;
-    background-color: rgba(77, 37, 15,.3);
+    padding: 20px 20px 20px 20px;
+    background-color: rgb(209, 188, 176);
     border-radius: 0 0 0 10px;
     gap: 10px;
 }
@@ -125,13 +135,16 @@ header{
 .hero h1{
     font-size:56px;
     color: rgba(99,99,99);
-}
-
-.hero button{
-    margin-top: 20px;
+    opacity: 0;
+    transform: translateY(5px);
+    animation: heroText 1.4s ease-out forwards;
 }
 
 /* Company Description Section */
+
+.company-description{
+    background-color: #e1dad1;
+}
 
 .description-text{
     display: flex;
@@ -145,10 +158,6 @@ header{
 
 .description-text h1{
     margin-bottom: 20px;
-}
-
-.description-text p{
-    font-size: 20px;
 }
 
 .description-image{
@@ -194,6 +203,7 @@ header{
 
 .brands-brands div{
     letter-spacing: 5px;
+    text-align: center;
 }
 
 .brands-text{
@@ -201,6 +211,7 @@ header{
     text-align: center;
     font-size: 20px;
     place-content: center;
+    text-align: center;
 }
 
 .sell-btn{
@@ -222,13 +233,17 @@ header{
     place-content: center;
     place-items: center;
     text-align: center;
-    /* background-color: #71594b; */
+    background-color: #e1dad1;
 }
 
 .locations-text{
     /* color: rgb(99, 99, 99); */
     /* color: #e1dad1; */
     color: rgb(99, 99, 99);
+}
+
+.locations-text h1{
+    margin-bottom: 20px;
 }
 
 .hours{
@@ -291,7 +306,7 @@ footer{
     header{
         display: flex;
         justify-content: space-between;
-        padding-left: 20px;
+        padding-left: 7px;
         padding-right: 20px;
     }
     
@@ -362,6 +377,13 @@ footer{
     }
 }
 
+@keyframes heroText{
+    to{
+        opacity: 1;
+        transform: translatey(0);
+    }
+}
+
 
 
 
@@ -372,21 +394,16 @@ footer{
 
 /* ABOUT PAGE*/
 
-.banner{
-    padding-top: 90px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
 .owners{
     padding: 60px 40px 0px 40px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     place-items: center;
     place-content: center;
-    margin: 40px 0;
     box-shadow: none;
+    padding: 40px;
+    margin-top: 60px;
+    background-color: rgb(229, 224, 216);
 }
 
 .owners-image{
@@ -404,7 +421,6 @@ footer{
     display: flex;
     flex-direction: column;
     gap: 20px;
-    font-size: 20px;
     text-align: center;
 }
 
@@ -439,16 +455,13 @@ footer{
     justify-content: baseline;
     align-items: baseline;
     color: rgb(99, 99, 99);
+    background-color: rgb(229, 224, 216);
 }
 
 .sell-header-1{
     height: auto;
     width: 100%;
     text-align: left;
-}
-
-.sell-instructions{
-    font-size: 20px;
 }
 
 .sell-header-2{
