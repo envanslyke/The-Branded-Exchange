@@ -13,6 +13,7 @@ p{
 a{
     text-decoration: none;
     color: #e1dad1;
+    color: rgb(240, 231, 223);
 }
 
 body{
@@ -44,6 +45,7 @@ header{
     place-items: center;
     font-size: 20px;
     background-color: rgb(199, 182, 169);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 .logo img{
@@ -73,7 +75,7 @@ header{
 }
 
 .hamburger-icon{
-    font-size: 32px;
+    font-size: 40px;
 }
 
 .hamburger-icon:hover{
@@ -91,7 +93,7 @@ header{
     padding: 20px 20px 20px 20px;
     background-color: rgb(199, 182, 169);
     border-radius: 0 0 0 10px;
-    gap: 10px;
+    gap: 30px;
 }
 
 .hamburger-nav a{
@@ -395,13 +397,12 @@ footer{
 /* ABOUT PAGE*/
 
 .owners{
-    padding: 60px 40px 0px 40px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     place-items: center;
     place-content: center;
     box-shadow: none;
-    padding: 40px;
+    padding: 60px 40px;
     margin-top: 60px;
     background-color: rgb(229, 224, 216);
 }
